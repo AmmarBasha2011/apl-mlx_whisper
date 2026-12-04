@@ -1,0 +1,20 @@
+{
+  "name": "mlx_whisper",
+  "package": "mlx-whisper",
+  "version": "1.0.0",
+  "title": "مكتبة mlx_whisper — مكتبة build للغة APL للغة APL",
+  "description": "مكتبة build للغة APL. كلمات عربية للغة APL تلف حزمة build.",
+  "entry": "mlx_whisper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mlx-whisper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mlx_whisper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mlx_whisper"
+}
